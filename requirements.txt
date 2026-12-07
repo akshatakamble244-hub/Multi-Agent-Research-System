@@ -1,0 +1,31 @@
+
+# Core LangChain and LCEL
+langchain>=1.0,<2.0
+langchain-core>=1.0,<2.0
+
+# Google Gemini API
+langchain-google-genai
+
+# Multi-Agent and ReAct Agent
+langgraph>=1.0,<2.0
+
+# Tavily Search Tool
+langchain-tavily
+tavily-python
+
+# BeautifulSoup Web Scraping
+beautifulsoup4
+requests
+lxml
+
+# Environment Variables
+python-dotenv
+
+# Data Validation
+pydantic
+
+# Async HTTP Requests
+httpx
+
+# Utilities
+typing-extensions
